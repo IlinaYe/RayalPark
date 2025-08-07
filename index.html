@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400..700;1,400..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/normalize.css" />
+    <link rel="stylesheet" href="./src/style.css" />
+    <title>Document</title>
+  </head>
+  <body>
+    <header class="header">
+      <div class="container">
+        <div class="header__inner">
+          <div class="logo header__logo">
+            <a href="#" class="logo-link"></a>
+            <img src="./assets/icons/logo.svg" alt="logo" class="logo-img" />
+            <h1 class="logo-text">Rayal Park</h1>
+          </div>
+          <nav class="header__nav">
+            <ul class="header__nav-list">
+              <li class="header__nav-item">
+                <a href="#" class="header__nav-link header__nav-link--active"
+                  >Home</a
+                >
+              </li>
+              <li class="header__nav-item">
+                <a href="#" class="header__nav-link">Features</a>
+              </li>
+              <li class="header__nav-item">
+                <a href="#" class="header__nav-link">Gallary</a>
+              </li>
+              <li class="header__nav-item">
+                <a href="#" class="header__nav-link">Testimonials</a>
+              </li>
+            </ul>
+          </nav>
+          <button class="btn">Book now</button>
+        </div>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <div class="container">
+          <div class="hero__inner">
+            <div class="hero__item">
+              <p class="subtitle">Serenity</p>
+              <h2 class="hero__title">
+                Stay with us feel like <span>home</span>.
+              </h2>
+              <p class="text">
+                Pet-friendly hotels are becoming increasingly popular; appealing
+                to travellers who can’t bear to be parted.
+              </p>
+              <button class="btn hero__btn">Read more</button>
+            </div>
+            <div class="hero__card">
+              <dl class="hero__card-info">
+                <div class="hero__card-item">
+                  <dt>Cheek in</dt>
+                  <dd><time datetime="2021-02-10">10 Feb 2021</time></dd>
+                </div>
+                <div class="hero__card-item">
+                  <dt>Cheek out</dt>
+                  <dd><time datetime="2021-02-13">13 Feb 2021</time></dd>
+                </div>
+                <div class="hero__card-item">
+                  <dt>Person</dt>
+                  <dd>2 Adults 1 kid</dd>
+                </div>
+              </dl>
+              <button class="btn header__btn">Find room</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="video">
+        <div class="container">
+          <div class="video__inner">
+            <div class="video__content">
+              <img
+                src="./assets/img/video-back.jpg"
+                alt="img"
+                class="video__img-back"
+              />
+              <div class="video__content-preview">
+                <img
+                  src="./assets/img/video-top.jpg"
+                  alt="img"
+                  class="video__content-img"
+                />
+                <a href="#" class="video__content-link"
+                  ><img src="./assets/icons/pop-up.svg" alt="pop-up"
+                /></a>
+              </div>
+              <img
+                src="./assets/icons/video-decor.svg"
+                alt="decor"
+                class="video__decor"
+              />
+            </div>
+            <div class="video__descr">
+              <p class="subtitle">dream holidays</p>
+              <h3 class="title">
+                Enjoy unforgettable experiences in dream hotels.
+              </h3>
+              <button class="btn">View more</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="advantages">
+        <div class="container">
+          <div class="advantages__descr">
+            <h3 class="title">Why you choose us!</h3>
+            <p class="text advantages__text">
+              Naturally, it’s becoming even more important for hotel and
+              hospitality brands to stand out from the crowd. Content marketing
+              remains a key way for hotels to do this.
+            </p>
+          </div>
+          <div class="advantages__items">
+            <div class="advantages__item">
+              <img
+                src="./assets/icons/advantages-1.svg"
+                alt="advantages"
+                class="advantages__icon"
+              />
+              <h3 class="title title__item">Easy booking</h3>
+              <p class="text advantages__item-text">
+                The booking process should include minimal steps.
+              </p>
+            </div>
+            <div class="advantages__item">
+              <img
+                src="./assets/icons/advantages-2.svg"
+                alt="advantages"
+                class="advantages__icon"
+              />
+              <h3 class="title title__item">Friendly interface</h3>
+              <p class="advantages__item-text">
+                A hotel booking engine with a good user-friendly.
+              </p>
+            </div>
+            <div class="advantages__item">
+              <img
+                src="./assets/icons/advantages-3.svg"
+                alt="advantages"
+                class="advantages__icon"
+              />
+              <h3 class="title title__item">Responsibility</h3>
+              <p class="advantages__item-text">
+                You should be able to add rooms to your system.
+              </p>
+            </div>
+            <div class="advantages__item">
+              <img
+                src="./assets/icons/advantages-4.svg"
+                alt="advantages"
+                class="advantages__icon"
+              />
+              <h3 class="title title__item">Quick order supply</h3>
+              <p class="advantages__item-text">
+                The booking process should include minimal steps.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="gallery">
+        <div class="container">
+          <div class="gallery__inner">
+            <div class="gallery__item gallery__item-descr">
+              <h3 class="title gallery__title">About hotel gallery</h3>
+              <p class="text gallery__text">
+                While some of these examples are real – actually offering guests
+                a stay in the locations advertised – it’s mainly just a way.
+              </p>
+              <button class="btn">View more</button>
+            </div>
+            <div class="gallery__item">
+              <img
+                src="./assets/img/gallery-1.jpg"
+                alt="img"
+                class="gallery__item-img"
+              />
+              <div class="gallery__item-card">
+                <div class="gallery__item-wrap">
+                  <p class="gallery__item-text">Lux: Room</p>
+                  <p class="gallery__item-price"><span>$60 </span> night</p>
+                </div>
+                <button class="btn gallery__btn">Book now</button>
+              </div>
+            </div>
+            <div class="gallery__item">
+              <img
+                src="./assets/img/gallery-2.jpg"
+                alt="img"
+                class="gallery__item-img"
+              />
+              <div class="gallery__item-card">
+                <div class="gallery__item-wrap">
+                  <p class="gallery__item-text">Mini Room</p>
+                  <p class="gallery__item-price"><span>$70</span> night</p>
+                </div>
+                <button class="btn gallery__btn">Book now</button>
+              </div>
+            </div>
+            <div class="gallery__item">
+              <img
+                src="./assets/img/gallery-3.jpg"
+                alt="img"
+                class="gallery__item-img"
+              />
+              <div class="gallery__item-card">
+                <div class="gallery__item-wrap">
+                  <p class="gallery__item-text">Stande Room</p>
+                  <p class="gallery__item-price"><span>$65</span> night</p>
+                </div>
+                <button class="btn gallery__btn">Book now</button>
+              </div>
+            </div>
+            <div class="gallery__item">
+              <img
+                src="./assets/img/gallery-4.jpg"
+                alt="img"
+                class="gallery__item-img"
+              />
+              <div class="gallery__item-card">
+                <div class="gallery__item-wrap">
+                  <p class="gallery__item-text">Single Room</p>
+                  <p class="gallery__item-price"><span>$55</span> night</p>
+                </div>
+                <button class="btn gallery__btn">Book now</button>
+              </div>
+            </div>
+            <div class="gallery__item">
+              <img
+                src="./assets/img/gallery-5.jpg"
+                alt="img"
+                class="gallery__item-img"
+              />
+              <div class="gallery__item-card">
+                <div class="gallery__item-wrap">
+                  <p class="gallery__item-text">Elite Room</p>
+                  <p class="gallery__item-price"><span>$65</span> night</p>
+                </div>
+                <button class="btn gallery__btn">Book now</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="review">
+        <div class="container">
+          <div class="rewiew__text">
+            <h3 class="title">What our client say</h3>
+            <button class="btn">View All</button>
+          </div>
+          <div class="review__items">
+            <div class="review__item">
+              <img
+                src="./assets/img/review-1.jpg"
+                alt="man"
+                class="review__item-img"
+              />
+              <p class="review__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                Ultrices.
+              </p>
+              <span class="review__item-author">David lee</span>
+              <span class="review__item-mail">davidlee@</span>
+            </div>
+            <div class="review__item review__item--active">
+              <img
+                src="./assets/img/review-2.jpg"
+                alt="man"
+                class="review__item-img"
+              />
+              <p class="review__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                Ultrices.
+              </p>
+              <span class="review__item-author">Ravi shankor</span>
+              <span class="review__item-mail">ravishankor@</span>
+            </div>
+            <div class="review__item">
+              <img
+                src="./assets/img/review-3.jpg"
+                alt="man"
+                class="review__item-img"
+              />
+              <p class="review__item-text">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit
+                Ultrices.
+              </p>
+              <span class="review__item-author">Thomas lew</span>
+              <span class="review__item-mail">thomaslew@</span>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="contact">
+        <div class="container">
+          <div class="contact__inner">
+            <h4 class="contact__subtitle">STAY IN TOUCH</h4>
+            <h3 class="title contact__title">
+              Join our email. First to know about specials,events and more!
+            </h3>
+            <form action="#" class="contact__form">
+              <input
+                type="email"
+                name="email"
+                placeholder="Enter your email address"
+                class="contact__email"
+              />
+              <button class="btn contact__btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+        <div class="footer__inner">
+          <div class="footer__descr">
+            <div class="logo footer__logo">
+              <a href="#" class="logo-link"></a>
+              <img src="./assets/icons/logo.svg" alt="logo" class="logo-img" />
+              <h1 class="logo-text">Rayal Park</h1>
+            </div>
+            <p class="footer__text">
+              Travel deals on hotels, flights, vacation packages.
+            </p>
+            <a href="mailto:@shovasatkhira88.com" class="footer__email"
+              >@shovasatkhira88.com</a
+            >
+            <div class="footer__socials">
+              <a class="footer__socials-link" href="#"><img
+                src="./assets/icons/facebook.svg"
+                alt="facebook"
+                class="footer__socials-icon"
+              /></a>
+              <a class="footer__socials-link" href="#"><img
+                src="./assets/icons/instagram.svg"
+                alt="instagram"
+                class="footer__socials-icon"
+              /></a>
+              <a class="footer__socials-link" href="#"><img
+                src="./assets/icons/twitter.svg"
+                alt="twitter"
+                class="footer__socials-icon"
+              /></a>
+              <a class="footer__socials-link" href="#"><img
+                src="./assets/icons/google.svg"
+                alt="google"
+                class="footer__socials-icon"
+              /></a>
+            </div>
+          </div>
+          <div class="footer__nav">
+            <h3 class="footer__nav-title">Home</h3>
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item">
+                <a href="#" class="footer__nav-link">Accessibility</a>
+              </li>
+              <li class="footer__nav-item">
+                <a href="#" class="footer__nav-link">Lertifiotion</a>
+              </li>
+              <li class="footer__nav-item">
+                <a href="#" class="footer__nav-link">Knowledge</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer__nav">
+            <h3 class="footer__nav-title">Pages</h3>
+            <ul class="footer__nav-list">
+              <li class="footer__nav-item">
+                <a href="#" class="footer__nav-link">Blogs</a>
+              </li>
+              <li class="footer__nav-item">
+                <a href="#" class="footer__nav-link">Careers</a>
+              </li>
+              <li class="footer__nav-item">
+                <a href="#" class="footer__nav-link">Communing</a>
+              </li>
+            </ul>
+          </div>
+          <div class="footer__form">
+              <h3 class="footer__nav-title">SUBSCRIBE</h3>
+              <form action="#" class="contact__form footer__contact">
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="Enter your email address"
+                  class="contact__email"
+                />
+                <button class="btn contact__btn">Subscribe</button>
+              </form>
+          </div>
+      </div>
+    </footer>
+
+  </body>
+</html>
